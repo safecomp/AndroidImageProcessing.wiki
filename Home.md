@@ -1,4 +1,4 @@
-Android Image Processing is a simple Image Processing Library with exemplar activities that demonstrate application of some image processing application 
+Android Image Processing is a simple Image Processing Library with exemplar activities that demonstrate application of some image processing concepts   
 this Library is implemented in pure java and it's main purpose is to be educational and not functional , i tried to implement algorithms clearly and don't make them complex so the performance of this library is not very good but in many cases is acceptable , for better performance i encourage you to use RenderScript 
 
 the first image processing utility is Dithering class that consist of famous dithering algorithms
@@ -42,4 +42,5 @@ randomDithering
 simpleThreshold  
 
 
+more about dithering [http://en.wikipedia.org/wiki/Dither](http://en.wikipedia.org/wiki/Dither)
  
