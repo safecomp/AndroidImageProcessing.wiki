@@ -43,4 +43,6 @@ simpleThreshold
 
 
 more about dithering [http://en.wikipedia.org/wiki/Dither](http://en.wikipedia.org/wiki/Dither)
+
+[TemperatureAdjustment](https://github.com/safecomp/AndroidImageProcessing/blob/master/AndroidImageProcessing/src/safecomp/ir/androidimageprocessing/TemperatureAdjustment.java) currently consist of a simple but practical method to change image temperature , you can use this class to make your image cold or warm ;-)
  
